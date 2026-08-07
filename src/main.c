@@ -1,7 +1,15 @@
-#include <stdio.h>
+#include "cli.h"
+#include "uart_win.h"
 
-int main(int argc, char const *argv[])
+int main(void)
 {
-    printf("Hello cli");
+    uartInit();
+    cliInit();
+
+    while(1)
+    {
+        cliMain();
+s    }
+
     return 0;
 }

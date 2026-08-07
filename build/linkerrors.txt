@@ -1,0 +1,8 @@
+================================================================================
+Linker Errors
+Generated: 2026-08-07T06:50:20.102Z
+Total Errors: 1
+================================================================================
+
+[LNK1168] (MSVC)
+cannot open C:\Users\kccistc\msvc-project\build\Debug\msvc_cli.exe for writing [C:\Users\kccistc\msvc-project\build\msvc_cli.vcxproj]
