@@ -39,7 +39,7 @@ static void handleChrInsert(uint8_t c)
 }
 
 static void handleBackspace(void){
-d    if(cli_cursor==0) return;
+    if(cli_cursor==0) return;
 
     for(int i =cli_cursor;i<cli_line_idx;i++){
         cli_line_buf[i-1]=cli_line_buf[i];

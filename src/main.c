@@ -9,7 +9,7 @@ int main(void)
     while(1)
     {
         cliMain();
-s    }
+    }
 
     return 0;
 }
